@@ -77,38 +77,42 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 20px;
-      background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 60%, rgba(0,0,0,0.1) 100%);
+      padding: 20px 20px 95px;
+      background: linear-gradient(to top, rgba(8,7,5,0.92) 0%, rgba(12,10,7,0.65) 55%, rgba(8,7,5,0.45) 100%);
+      text-decoration: none;
+      cursor: pointer;
     }
     .slide-overlay-tag {
-      font-size: 0.65rem;
-      letter-spacing: 0.35em;
+      font-size: 0.7rem;
+      letter-spacing: 0.32em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: var(--gold-light);
       font-weight: 700;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       opacity: 0;
-      animation: fadeSlideIn 0.8s 0.3s forwards;
+      animation: fadeSlideIn 0.8s 0.2s forwards;
     }
     .slide-overlay-title {
       font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(2.2rem, 6vw, 5rem);
+      font-size: clamp(2rem, 5.5vw, 4.4rem);
       font-weight: 700;
       color: #ffffff;
-      line-height: 1.1;
+      line-height: 1.08;
       margin-bottom: 10px;
-      text-shadow: 0 4px 30px rgba(0,0,0,0.6);
+      text-shadow: 0 4px 30px rgba(0,0,0,0.75);
       opacity: 0;
-      animation: fadeSlideIn 0.8s 0.5s forwards;
+      animation: fadeSlideIn 0.8s 0.4s forwards;
     }
-    .slide-overlay-title em { color: var(--gold); font-style: italic; }
+    .slide-overlay-title em { color: var(--gold-light); font-style: italic; }
     .slide-overlay-sub {
-      font-size: 1rem;
-      color: rgba(255,255,255,0.75);
-      letter-spacing: 0.1em;
-      margin-bottom: 28px;
+      font-size: clamp(0.82rem, 2vw, 1rem);
+      color: rgba(255,255,255,0.9);
+      letter-spacing: 0.08em;
+      margin-bottom: 22px;
+      max-width: 750px;
+      line-height: 1.6;
       opacity: 0;
-      animation: fadeSlideIn 0.8s 0.7s forwards;
+      animation: fadeSlideIn 0.8s 0.6s forwards;
     }
     .slide-reg-btn {
       display: inline-block;
@@ -213,25 +217,36 @@
 
   <!-- Hero Slider -->
   <section class="slider">
-    <!-- Slide 1 -->
-    <div class="slide active" style="background: url('images/award1.jpeg') center/cover;">
+    <!-- Slide 1: Junior, Mister & Miss Chhattisgarh 2027 (Clickable anywhere) -->
+    <div class="slide active" style="background: url('images/hero2.jpeg') center/cover;">
+      <img src="images/hero2.jpeg" alt="Junior, Mister & Miss Chhattisgarh 2027" style="position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; object-position: center;">
+      <a href="events.html#mrmiss-detail" class="slide-overlay-content" aria-label="Open Junior, Mister & Miss Chhattisgarh 2027 Event & Registration">
+        <div class="slide-overlay-tag">✦ CHINHARIMODEL’S Presents &bull; Be The Next Star ✦</div>
+        <div class="slide-overlay-title">Junior, Mister &amp; Miss<br><em>Chhattisgarh 2027</em></div>
+        <div class="slide-overlay-sub">Semifinal: 10 Jan 2027 (Rama Magneto Mall) &nbsp;|&nbsp; Grand Finale: 24 Jan 2027 (Hotel Grand Arjun, Bilaspur)<br>Registration Fee: ₹1,000/- &nbsp;|&nbsp; Junior (&le;15) &bull; Mister (15+) &bull; Miss (15+)</div>
+        <span class="slide-reg-btn">👑 Registration Open &mdash; Apply Now</span>
+      </a>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide" style="background: url('images/award1.jpeg') center/cover;">
       <div style="position: absolute; inset: 0; backdrop-filter: blur(25px); background: rgba(255,255,255,0.3);"></div>
       <img src="images/award1.jpeg" alt="Chinhari Models Award" style="position: relative; z-index: 2;">
     </div>
 
-    <!-- Slide 2 -->
+    <!-- Slide 3 -->
     <div class="slide" style="background: url('images/hero1.jpeg') center/cover;">
       <div style="position: absolute; inset: 0; backdrop-filter: blur(25px); background: rgba(255,255,255,0.3);"></div>
       <img src="images/hero1.jpeg" alt="Chinhari Models Hero" style="position: relative; z-index: 2;">
     </div>
 
-    <!-- Slide 3 -->
+    <!-- Slide 4 -->
     <div class="slide" style="background: url('images/hero2.jpeg') center/cover;">
       <div style="position: absolute; inset: 0; backdrop-filter: blur(25px); background: rgba(255,255,255,0.3);"></div>
       <img src="images/hero2.jpeg" alt="Chinhari Models Hero 2" style="position: relative; z-index: 2;">
     </div>
 
-    <!-- Slide 4 -->
+    <!-- Slide 5 -->
     <div class="slide" style="background: url('images/hero3.jpeg') center/cover;">
       <div style="position: absolute; inset: 0; backdrop-filter: blur(25px); background: rgba(255,255,255,0.3);"></div>
       <img src="images/hero3.jpeg" alt="Chinhari Models Hero 3" style="position: relative; z-index: 2;">
@@ -242,24 +257,21 @@
       <div class="dot" onclick="currentSlide(1)"></div>
       <div class="dot" onclick="currentSlide(2)"></div>
       <div class="dot" onclick="currentSlide(3)"></div>
+      <div class="dot" onclick="currentSlide(4)"></div>
     </div>
   </section>
 
   <!-- Registration Marquee Banner -->
-  <a href="#register" class="reg-marquee-bar">
+  <a href="events.html#mrmiss-detail" class="reg-marquee-bar">
     <div class="reg-marquee-inner">
       <!-- Repeated for seamless loop -->
-      <span class="marquee-item"><span class="marquee-crown">👑</span> <span class="marquee-badge">Registration Open</span> Mr &amp; Miss Chhattisgarh</span>
+      <span class="marquee-item"><span class="marquee-crown">👑</span> <span class="marquee-badge">Registration Open</span> Junior, Mister &amp; Miss Chhattisgarh 2027 &bull; Finale 24 Jan 2027</span>
       <span class="marquee-dot">◆</span>
-      <span class="marquee-item"><span class="marquee-crown">👑</span> <span class="marquee-badge">Registration Open</span> Mr &amp; Miss Chhattisgarh</span>
+      <span class="marquee-item"><span class="marquee-crown">👑</span> <span class="marquee-badge">Registration Open</span> Junior, Mister &amp; Miss Chhattisgarh 2027 &bull; Semifinal 10 Jan 2027</span>
       <span class="marquee-dot">◆</span>
-      <span class="marquee-item"><span class="marquee-crown">👑</span> <span class="marquee-badge">Registration Open</span> Mr &amp; Miss Chhattisgarh</span>
+      <span class="marquee-item"><span class="marquee-crown">👑</span> <span class="marquee-badge">Registration Open</span> Junior, Mister &amp; Miss Chhattisgarh 2027 &bull; Finale 24 Jan 2027</span>
       <span class="marquee-dot">◆</span>
-      <span class="marquee-item"><span class="marquee-crown">👑</span> <span class="marquee-badge">Registration Open</span> Mr &amp; Miss Chhattisgarh</span>
-      <span class="marquee-dot">◆</span>
-      <span class="marquee-item"><span class="marquee-crown">👑</span> <span class="marquee-badge">Registration Open</span> Mr &amp; Miss Chhattisgarh</span>
-      <span class="marquee-dot">◆</span>
-      <span class="marquee-item"><span class="marquee-crown">👑</span> <span class="marquee-badge">Registration Open</span> Mr &amp; Miss Chhattisgarh</span>
+      <span class="marquee-item"><span class="marquee-crown">👑</span> <span class="marquee-badge">Registration Open</span> Junior, Mister &amp; Miss Chhattisgarh 2027 &bull; Semifinal 10 Jan 2027</span>
       <span class="marquee-dot">◆</span>
     </div>
   </a>
@@ -385,32 +397,39 @@
     </div>
   </section>
 
-  <!-- Mr & Miss Chhattisgarh Registration Section -->
+  <!-- Junior, Mister & Miss Chhattisgarh 2027 Registration Section -->
   <section class="section section-darker" id="register" style="text-align: center; position: relative; overflow: hidden;">
-    <div style="position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(212,160,23,0.08) 0%, transparent 70%); pointer-events: none;"></div>
-    <div class="animate-up">
-      <div class="section-label">✦ Now Accepting Applications ✦</div>
-      <h2 class="section-title" style="font-size: clamp(2rem, 5vw, 3.5rem);">Mr &amp; Miss <em>Chhattisgarh</em></h2>
-      <p class="section-text" style="margin: 0 auto 20px; max-width: 650px; line-height: 1.9;">Chinhari Models invites talented individuals from across Chhattisgarh to compete in the state's most prestigious pageant. Showcase your confidence, beauty, and cultural pride on the grandest stage.</p>
+    <div style="position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(212,160,23,0.12) 0%, transparent 70%); pointer-events: none;"></div>
+    <div class="animate-up" style="position: relative; z-index: 2;">
+      <div class="section-label" style="justify-content: center;">✦ Official Registration Open &bull; CHINHARIMODEL’S ✦</div>
+      <h2 class="section-title" style="font-size: clamp(2rem, 5vw, 3.6rem); color: #ffffff;">Junior, Mister &amp; Miss <em>Chhattisgarh 2027</em></h2>
+      <div style="font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; color: var(--gold-light); letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; margin: -12px 0 16px;">Be The Next Star of Chhattisgarh!</div>
+      <p class="section-text" style="margin: 0 auto 24px; max-width: 720px; line-height: 1.9; color: #d1cbc2;">
+        A platform to learn, grow &amp; shine! Categories: <strong style="color: #ffffff;">Junior</strong> (Up to 15 Yrs), <strong style="color: #ffffff;">Mister</strong> (Male, 15+ Yrs) &amp; <strong style="color: #ffffff;">Miss</strong> (Female, 15+ Yrs). Show + Grooming Fee after finalist selection: <strong style="color: var(--gold-light);">₹5,000/-</strong>.
+      </p>
 
-      <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin: 30px 0 40px;">
-        <div style="background: rgba(212,160,23,0.08); border: 1px solid rgba(212,160,23,0.25); border-radius: 8px; padding: 20px 30px; min-width: 140px;">
-          <div style="font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--gold); font-weight: 700;">18+</div>
-          <div style="font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-top: 5px;">Age Group</div>
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin: 28px 0 38px;">
+        <div style="background: rgba(212,160,23,0.08); border: 1px solid rgba(212,160,23,0.35); border-radius: 10px; padding: 20px 26px; min-width: 175px;">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--gold-light); font-weight: 700;">₹1,000/-</div>
+          <div style="font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: #d1cbc2; margin-top: 6px;">Online Registration Fee</div>
         </div>
-        <div style="background: rgba(212,160,23,0.08); border: 1px solid rgba(212,160,23,0.25); border-radius: 8px; padding: 20px 30px; min-width: 140px;">
-          <div style="font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--gold); font-weight: 700;">CG</div>
-          <div style="font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-top: 5px;">State Level</div>
+        <div style="background: rgba(212,160,23,0.08); border: 1px solid rgba(212,160,23,0.35); border-radius: 10px; padding: 20px 26px; min-width: 175px;">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--gold-light); font-weight: 700;">10 Jan</div>
+          <div style="font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: #d1cbc2; margin-top: 6px;">Semifinal &bull; Rama Magneto</div>
         </div>
-        <div style="background: rgba(212,160,23,0.08); border: 1px solid rgba(212,160,23,0.25); border-radius: 8px; padding: 20px 30px; min-width: 140px;">
-          <div style="font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--gold); font-weight: 700;">👑</div>
-          <div style="font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-top: 5px;">Crown &amp; Title</div>
+        <div style="background: rgba(212,160,23,0.08); border: 1px solid rgba(212,160,23,0.35); border-radius: 10px; padding: 20px 26px; min-width: 175px;">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--gold-light); font-weight: 700;">21–22 Jan</div>
+          <div style="font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: #d1cbc2; margin-top: 6px;">Grooming &bull; 40 Marks</div>
+        </div>
+        <div style="background: rgba(212,160,23,0.08); border: 1px solid rgba(212,160,23,0.35); border-radius: 10px; padding: 20px 26px; min-width: 175px;">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--gold-light); font-weight: 700;">24 Jan</div>
+          <div style="font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: #d1cbc2; margin-top: 6px;">Finale &bull; Hotel Grand Arjun</div>
         </div>
       </div>
 
       <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-        <a href="events.html#mrmiss-detail" class="btn-primary" style="font-size: 0.8rem; letter-spacing: 0.2em;">🏆 View Details & Register</a>
-        <a href="training.html" class="btn-outline" style="font-size: 0.8rem; letter-spacing: 0.2em;">Join Chinhari Academy</a>
+        <a href="events.html#mrmiss-detail" class="btn-primary" style="font-size: 0.8rem; letter-spacing: 0.2em;">🏆 View Details &amp; Register</a>
+        <a href="Chinharimodels_Registration_Form_Agreement_2027.pdf" target="_blank" class="btn-outline" style="font-size: 0.8rem; letter-spacing: 0.2em; color: #ffffff; border-color: rgba(212,160,23,0.5);">📄 Official PDF Form</a>
       </div>
     </div>
   </section>
